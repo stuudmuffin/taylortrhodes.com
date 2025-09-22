@@ -1,4 +1,4 @@
-image: docker:28.3.3
+image: docker:28.4.0
 
 variables:
   SSH_PRIVATE_KEY: ${SSH_PRIVATE_KEY}
@@ -24,7 +24,7 @@ Build Image:
       - .gitlab-ci.yml
     - when: manual 
   services:
-    - docker:28.3.3-dind
+    - docker:28.4.0-dind
   before_script:
     - echo $CI_REGISTRY
     - echo $CI_PROJECT_PATH
